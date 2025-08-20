@@ -1,0 +1,14 @@
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.AssemblyInfoInputs.cache
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.AssemblyInfo.cs
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.csproj.CoreCompileInputs.cache
+C:\Users\guilherme59267616\Documents\projetos\ex5\bin\Debug\net8.0\ex5.exe
+C:\Users\guilherme59267616\Documents\projetos\ex5\bin\Debug\net8.0\ex5.deps.json
+C:\Users\guilherme59267616\Documents\projetos\ex5\bin\Debug\net8.0\ex5.runtimeconfig.json
+C:\Users\guilherme59267616\Documents\projetos\ex5\bin\Debug\net8.0\ex5.dll
+C:\Users\guilherme59267616\Documents\projetos\ex5\bin\Debug\net8.0\ex5.pdb
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.dll
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\refint\ex5.dll
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.pdb
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ex5.genruntimeconfig.cache
+C:\Users\guilherme59267616\Documents\projetos\ex5\obj\Debug\net8.0\ref\ex5.dll
